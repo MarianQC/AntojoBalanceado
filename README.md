@@ -2,6 +2,10 @@
 
 Sitio web multipágina en HTML5, CSS3 y JavaScript vanilla, basado en el dossier de planificación del proyecto.
 
+## Sitio en línea
+
+🔗 **https://marianqc.github.io/AntojoBalanceado/**
+
 ## Ejecutar en Windows
 
 1. Descomprime la carpeta `antojo-balanceado`.
